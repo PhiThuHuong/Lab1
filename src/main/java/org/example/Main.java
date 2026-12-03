@@ -1,4 +1,6 @@
+
 package org.example;
+
 public class Main {
 
     public static int countEvenNumbers(int a, int b) {
